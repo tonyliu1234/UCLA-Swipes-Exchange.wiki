@@ -30,6 +30,30 @@ Exciting news! You don't need to worry about anything regarding installing or de
     ```
 5. **Enjoy the app on local!**
 
+## Using Docker for Development
+
+For developers looking to set up a consistent and isolated development environment, our project supports containerization using Docker. This approach is particularly beneficial for ensuring that all developers work within the same environment, avoiding the "it works on my machine" problem.
+
+### Docker Development Container
+
+We have provided the necessary configuration files in the `./devcontainer` folder. This includes:
+
+- `devcontainer.json`: Configures the development container environment.
+- `Dockerfile`: Specifies the setup of the Docker container, starting from a base Ubuntu image and including the necessary dependencies and extensions for development.
+
+By using these configurations, you can quickly spin up a Docker container tailored for full-stack development of our project.
+
+### Getting Started with Docker
+
+To use Docker for your development environment:
+
+1. Ensure you have Docker installed on your machine.
+2. Navigate to the `./devcontainer` folder in our repository.
+3. Use the `Dockerfile` and `devcontainer.json` to build and run your Docker container.
+
+This setup will provide you with a development environment that mirrors our recommended settings, helping you get up and running with the project quickly.
+
+
 ## Sign In and Sign Up
 
 When you access the application through the link, you will be first led to the login page:
