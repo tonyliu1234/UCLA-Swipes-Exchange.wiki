@@ -77,17 +77,17 @@ In this page, we can see we have user information on the right, and on the left 
 
 4. Selling button will lead us to the page showing all of our ASKS:
 
-    ![Selling Records Page](https://github.com/Markliniubility/UCLA-Swipes-Exchange/blob/readmeSrc/SELLING.png)
+    ![Selling Records Page](https://github.com/Markliniubility/UCLA-Swipes-Exchange/blob/readme/readmeSrc/SELLING.png)
 
 5. Edit profile will allow us to edit our profile:
 
-    ![Edit Profile Page](https://github.com/Markliniubility/UCLA-Swipes-Exchange/blob/readmeSrc/EDIT.png)
+    ![Edit Profile Page](https://github.com/Markliniubility/UCLA-Swipes-Exchange/blob/readme/readmeSrc/EDIT.png)
 
     When finishing editing, click on submit to save the changes.
 
 6. Notification button will lead you to the page showing all of the notifications sent when there is a match between your order and others':
 
-    ![Notification Page](https://github.com/Markliniubility/UCLA-Swipes-Exchange/blob/readmeSrc/NOTIFICA.png)
+    ![Notification Page](https://github.com/Markliniubility/UCLA-Swipes-Exchange/blob/readme/readmeSrc/NOTIFICA.png)
 
     Check in the notification, you can see the contact information of the other side users, and then you can communicate directly to have the deal done!
 
@@ -97,17 +97,17 @@ In this page, we can see we have user information on the right, and on the left 
 
 Now go back to the home page. When we click on `PLACE BID` or `BUY For $xx`, we are led to the BID creation page:
 
-![BID Creation Page](https://github.com/Markliniubility/UCLA-Swipes-Exchange/blob/readmeSrc/BID_CREATION.png)
+![BID Creation Page](https://github.com/Markliniubility/UCLA-Swipes-Exchange/blob/readme/readmeSrc/BID_CREATION.png)
 
 You can directly enter your expected price value to the input box, while we also suggest you with various prices you can input, indicating a good, better, and instant price for making the bid based on the historical data of deals and current available ASKS.
 
 When you click on the PLACE BID button on the BID creation box, you will be shown a pop-up window indicating you have created the order successfully.
 
-![Successful Create Order Pop Up](https://github.com/Markliniubility/UCLA-Swipes-Exchange/blob/readmeSrc/BID_CREATE_SUC.png)
+![Successful Create Order Pop Up](https://github.com/Markliniubility/UCLA-Swipes-Exchange/blob/readme/readmeSrc/BID_CREATE_SUC.png)
 
 The same thing for Selling. When we click on `SELL FOR $xx` or `ASK FOR MORE`, we are led to the ASK creation page:
 
-![ASK Creation Page](https://github.com/Markliniubility/UCLA-Swipes-Exchange/blob/readmeSrc/ASK_CREATION.png)
+![ASK Creation Page](https://github.com/Markliniubility/UCLA-Swipes-Exchange/blob/readme/readmeSrc/ASK_CREATION.png)
 
 You can directly enter your expected price value to the input box, while we also suggest you with various prices you can input, indicating the current best price for making the ask based on the current available BIDS.
 
