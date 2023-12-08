@@ -57,7 +57,8 @@ This setup will provide you with a development environment that mirrors our reco
 
 When you access the application through the link, you will be first led to the login page:
 
-![Sign In Page](https://github.com/tonyliu1234/UCLA-Swipes-Exchange/blob/readme/readmeSrc/SIGNIN.png)
+![Sign In Page](https://github.com/tonyliu1234/UCLA-Swipes-Exchange/blob/main/readmeSrc/SIGNIN.png)
+
 
 If you already have registered an account, enter your registered email and password and click on the SIGN IN button to direct yourself to the home page.
 
