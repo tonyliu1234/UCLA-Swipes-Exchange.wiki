@@ -53,6 +53,7 @@ To use Docker for your development environment:
 
 This setup will provide you with a development environment that mirrors our recommended settings, helping you get up and running with the project quickly.
 
+# Features
 
 ## Sign In and Sign Up
 
